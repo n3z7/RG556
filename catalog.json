@@ -1,0 +1,324 @@
+{
+  "version": 2,
+  "frontends": [
+    {
+      "id": "anbernic",
+      "name": "Anbernic",
+      "package": "com.anbernic.home",
+      "description": "El frontend de fábrica",
+      "source": {
+        "type": "preinstalled"
+      },
+      "preselected": true
+    },
+    {
+      "id": "esde",
+      "name": "ES-DE",
+      "package": "org.es_de.frontend",
+      "description": "EmulationStation Desktop Edition",
+      "source": {
+        "type": "url",
+        "url": "https://www.dropbox.com/scl/fi/kd8ubzrdnfmpmib3lgsdt/ES-DE_3.5.0-65.apk?rlkey=2m1lln69zos30gom2mw7pjnge&st=thc33xki&dl=1"
+      }
+    },
+    {
+      "id": "daijisho",
+      "name": "Daijishō",
+      "package": "com.magneticchen.daijishou",
+      "description": "Frontend retro",
+      "source": {
+        "type": "github",
+        "repo": "TapiocaFox/Daijishou",
+        "asset": "\\.apk$"
+      }
+    },
+    {
+      "id": "iisu",
+      "name": "iiSU",
+      "package": "",
+      "description": "Frontend iiSU",
+      "source": {
+        "type": "github",
+        "repo": "iisu-network/iiSU",
+        "asset": "\\.apk$"
+      }
+    },
+    {
+      "id": "neostation",
+      "name": "NeoStation",
+      "package": "",
+      "description": "Frontend NeoStation",
+      "source": {
+        "type": "github",
+        "repo": "misobadev/neostation-frontend",
+        "asset": "android-arm64-v8a.*\\.apk$"
+      }
+    },
+    {
+      "id": "consolelauncher",
+      "name": "Console Launcher",
+      "package": "",
+      "description": "Launcher estilo consola",
+      "source": {
+        "type": "github",
+        "repo": "likeich/console-launcher",
+        "asset": "\\.apk$"
+      }
+    },
+    {
+      "id": "beacon",
+      "name": "Beacon",
+      "package": "com.radikal.gamelauncher",
+      "description": "Beacon Game Launcher",
+      "source": {
+        "type": "url",
+        "url": "https://www.dropbox.com/scl/fi/ybte3l9c1ghnlfn4eeu63/Beacon_1.9.0.2.apk?rlkey=2ryj9345mf5tlbi5ysujt5jfm&st=ih0urxpd&dl=1"
+      }
+    },
+    {
+      "id": "android",
+      "name": "Android",
+      "package": "com.android.launcher3",
+      "description": "Escritorio clásico de Android",
+      "source": {
+        "type": "preinstalled"
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": "emus",
+      "title": "Emuladores",
+      "items": [
+        {
+          "id": "retroarch",
+          "name": "RetroArch",
+          "package": "com.retroarch.aarch64",
+          "description": "Multisistema",
+          "source": {
+            "type": "manual",
+            "note": "Abre la última versión › android › RetroArch_aarch64.apk",
+            "link": "https://buildbot.libretro.com/stable"
+          }
+        },
+        {
+          "id": "duckstation",
+          "name": "DuckStation",
+          "package": "com.github.stenzek.duckstation",
+          "description": "PlayStation",
+          "source": {
+            "type": "url",
+            "url": "https://duckstation-mirror.rmacias.workers.dev/duckstation-android.apk"
+          }
+        },
+        {
+          "id": "nethersx2",
+          "name": "NetherSX2",
+          "package": "xyz.aethersx2.android",
+          "description": "PlayStation 2 · sustituye a AetherSX2",
+          "source": {
+            "type": "url",
+            "url": "https://www.dropbox.com/scl/fi/ojhdxg35eap9y22a2h6bd/NetherSX2.apk?rlkey=84ki3giz45r4ny6bbzbuotrrq&st=vnlo1493&dl=1"
+          }
+        },
+        {
+          "id": "ppsspp",
+          "name": "PPSSPP",
+          "package": "org.ppsspp.ppsspp",
+          "description": "PSP",
+          "source": {
+            "type": "manual",
+            "note": "Descarga la versión de Android en la web oficial",
+            "link": "https://www.ppsspp.org/download/"
+          }
+        },
+        {
+          "id": "vita3k",
+          "name": "Vita3K",
+          "package": "",
+          "description": "PS Vita",
+          "source": {
+            "type": "github",
+            "repo": "Vita3K/Vita3K-builds",
+            "asset": "android\\.apk$"
+          }
+        },
+        {
+          "id": "vita3kplus",
+          "name": "Vita3K Plus",
+          "package": "",
+          "description": "PS Vita (versión mejorada)",
+          "source": {
+            "type": "github",
+            "repo": "nckstwrt/Vita3K-Plus",
+            "asset": "\\.apk$"
+          }
+        },
+        {
+          "id": "flycast",
+          "name": "Flycast",
+          "package": "com.flycast.emulator",
+          "description": "Dreamcast, Naomi y Atomiswave",
+          "source": {
+            "type": "github",
+            "repo": "flyinghead/flycast",
+            "asset": "^flycast-.*\\.apk$"
+          }
+        },
+        {
+          "id": "dolphin",
+          "name": "Dolphin",
+          "package": "org.dolphinemu.dolphinemu",
+          "description": "GameCube y Wii",
+          "source": {
+            "type": "manual",
+            "note": "Descarga la versión de Android en la web oficial",
+            "link": "https://dolphin-emu.org/download/"
+          }
+        },
+        {
+          "id": "cemu",
+          "name": "Cemu",
+          "package": "",
+          "description": "Wii U",
+          "source": {
+            "type": "github",
+            "repo": "sapphirerhodonite/cemu",
+            "asset": "\\.apk$"
+          }
+        },
+        {
+          "id": "cemuplus",
+          "name": "Cemu Plus",
+          "package": "",
+          "description": "Wii U (versión mejorada)",
+          "source": {
+            "type": "github",
+            "repo": "danielcamilo1/cemu-plus",
+            "asset": "\\.apk$"
+          }
+        },
+        {
+          "id": "citra",
+          "name": "Citra MMJ",
+          "package": "",
+          "description": "Nintendo 3DS",
+          "source": {
+            "type": "github",
+            "repo": "weihuoya/citra",
+            "asset": "^Citra_MMJ_[0-9]+\\.apk$"
+          }
+        },
+        {
+          "id": "azahar",
+          "name": "Azahar",
+          "package": "",
+          "description": "Nintendo 3DS",
+          "source": {
+            "type": "github",
+            "repo": "azahar-emu/azahar",
+            "asset": "android-vanilla.*\\.apk$"
+          }
+        },
+        {
+          "id": "eden",
+          "name": "Eden",
+          "package": "",
+          "description": "Nintendo Switch",
+          "source": {
+            "type": "url",
+            "url": "https://www.dropbox.com/scl/fi/4a30rilp1gtt9tf9j5bef/Eden-v0.0.3.apk?rlkey=thwo9swej0m9we75zn8yrck15&st=5wp24640&dl=1"
+          }
+        },
+        {
+          "id": "citron",
+          "name": "Citron",
+          "package": "",
+          "description": "Nintendo Switch",
+          "source": {
+            "type": "github",
+            "repo": "citron-neo/emulator",
+            "asset": "android.*\\.apk$|\\.apk$"
+          }
+        },
+        {
+          "id": "sudachi",
+          "name": "Sudachi",
+          "package": "",
+          "description": "Nintendo Switch",
+          "source": {
+            "type": "url",
+            "url": "https://www.dropbox.com/scl/fi/ut9882osir95m8qpcohvh/Sudachi-v1.0.5.apk?rlkey=kl4hrkk15ljouog1ir88hmhw4&st=m79zi5h5&dl=1"
+          }
+        },
+        {
+          "id": "hakux",
+          "name": "hakuX",
+          "package": "",
+          "description": "Xbox",
+          "source": {
+            "type": "github",
+            "repo": "rfandango/hakuX",
+            "asset": "\\.apk$"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mundoconsolas",
+      "title": "Apps MundoConsolas",
+      "items": [
+        {
+          "id": "closerom",
+          "name": "CloseRom",
+          "package": "com.closerom.app",
+          "description": "Cierra el emulador y vuelve al frontend",
+          "source": {
+            "type": "url",
+            "url": "https://www.dropbox.com/scl/fi/rdmylzyzx6g8b1bbuchjl/CloseRom_1.0.apk?rlkey=jzzwslulhodstlwilpjnzuqjo&st=ccudop85&dl=1"
+          },
+          "preselected": true
+        },
+        {
+          "id": "convertertool",
+          "name": "ConverterTool",
+          "package": "com.convertertool.app",
+          "description": "Convierte NSZ, XCI, RVZ, CHD, 3DS…",
+          "source": {
+            "type": "url",
+            "url": "https://www.dropbox.com/scl/fi/kotnpowhlkagv59fho370/ConverterTool_2.0.apk?rlkey=wi550l4orvke3cljzyziez8yp&st=emfa8vbg&dl=1"
+          },
+          "preselected": true
+        }
+      ]
+    },
+    {
+      "id": "utils",
+      "title": "Utilidades",
+      "items": [
+        {
+          "id": "magisk",
+          "name": "Magisk",
+          "package": "com.topjohnwu.magisk",
+          "description": "Gestor del root",
+          "source": {
+            "type": "github",
+            "repo": "topjohnwu/Magisk",
+            "asset": "^Magisk-v.*\\.apk$"
+          },
+          "preselected": true
+        }
+      ]
+    }
+  ],
+  "debloat": [
+    "com.anbernic.ai",
+    "com.ylm.magicwallpaper1",
+    "com.android.egg",
+    "com.android.dreams.basic",
+    "com.android.dreams.phototable",
+    "com.android.bookmarkprovider",
+    "com.android.providers.partnerbookmarks",
+    "com.android.traceur"
+  ]
+}
