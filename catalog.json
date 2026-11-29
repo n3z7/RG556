@@ -289,7 +289,7 @@
     {
       "id": "mundoconsolas",
       "title": "Apps MundoConsolas",
-      "items": 
+      "items": [
         {
           "id": "convertertool",
           "name": "ConverterTool",
