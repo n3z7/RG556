@@ -302,6 +302,18 @@
           "preselected": true,
           "icon": "https://raw.githubusercontent.com/n3z7/RG556/refs/heads/main/icons/convertertool.png"
         }
+        {
+          "id": "frostbox",
+          "name": "FrostBox",
+          "package": "com.frostbox.app",
+          "description": "Congela y Descongela apps, desinstala apps del sistema y mas...",
+          "source": {
+            "type": "url",
+            "url": "https://www.dropbox.com/scl/fi/i69y23rhfgo20fiei4yxd/FrostBox.apk?rlkey=ylup06x1i9a3skx8bjrl386xw&st=133nvk9e&dl=1"
+          },
+          "preselected": true,
+          "icon": "https://raw.githubusercontent.com/n3z7/RG556/refs/heads/main/icons/FrostBox.png"
+        }
       ]
     },
     {
