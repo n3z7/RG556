@@ -328,7 +328,7 @@
       ]
     },
     {
-      "id": "utils",
+            "id": "utils",
       "title": "Utilidades",
       "items": [
         {
@@ -343,6 +343,18 @@
           },
           "preselected": true,
           "icon": "https://raw.githubusercontent.com/n3z7/RG556/refs/heads/main/icons/magisk.png"
+        },
+        {
+          "id": "mtmanager",
+          "name": "MT Manager",
+          "package": "bin.mt.plus",
+          "description": "Gestor de archivos y editor de APK",
+          "source": {
+            "type": "url",
+            "url": "https://www.dropbox.com/scl/fi/o8q4hpwkbchpywroa48ka/MT-Manager.apk?rlkey=gj2c54ghi44gi0qxt008unj38&st=fek9x2j2&dl=1"
+          },
+          "preselected": true,
+          "icon": "https://raw.githubusercontent.com/n3z7/RG556/refs/heads/main/icons/mtmanager.png"
         }
       ]
     }
