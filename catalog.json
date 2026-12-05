@@ -302,18 +302,6 @@
           "icon": "https://raw.githubusercontent.com/n3z7/RG556/refs/heads/main/icons/convertertool.png"
         },
         {
-          "id": "closerom",
-          "name": "CloseRom",
-          "package": "com.closerom.app",
-          "description": "Cierra el emulador y vuelve al frontend",
-          "source": {
-            "type": "url",
-            "url": "https://www.dropbox.com/scl/fi/rdmylzyzx6g8b1bbuchjl/CloseRom_1.0.apk?rlkey=jzzwslulhodstlwilpjnzuqjo&st=ccudop85&dl=1"
-          },
-          "preselected": true,
-          "icon": "https://raw.githubusercontent.com/n3z7/RG556/refs/heads/main/icons/CloseRom.png"
-        },
-        {
           "id": "frostbox",
           "name": "FrostBox",
           "package": "com.frostbox.app",
