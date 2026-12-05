@@ -120,17 +120,6 @@
           "icon": "https://raw.githubusercontent.com/n3z7/RG556/refs/heads/main/icons/duckstation.png"
         },
         {
-          "id": "nethersx2",
-          "name": "NetherSX2",
-          "package": "xyz.aethersx2.android",
-          "description": "PlayStation 2",
-          "source": {
-            "type": "url",
-            "url": "https://www.dropbox.com/scl/fi/lglhm52yaln7tcbt2gafr/NetherSX2.apk?rlkey=yl0myt50t6liviggwxi25foux&st=s92bufjr&dl=1"
-          },
-          "icon": "https://raw.githubusercontent.com/n3z7/RG556/refs/heads/main/icons/nethersx2.png"
-        },
-        {
           "id": "ppsspp",
           "name": "PPSSPP",
           "package": "org.ppsspp.ppssppgold",
@@ -212,18 +201,6 @@
             "asset": "\\.apk$"
           },
           "icon": "https://raw.githubusercontent.com/n3z7/RG556/refs/heads/main/icons/cemuplus.png"
-        },
-        {
-          "id": "citra",
-          "name": "Citra MMJ",
-          "package": "org.citra.emu",
-          "description": "Nintendo 3DS",
-          "source": {
-            "type": "github",
-            "repo": "weihuoya/citra",
-            "asset": "^Citra_MMJ_[0-9]+\\.apk$"
-          },
-          "icon": "https://raw.githubusercontent.com/n3z7/RG556/refs/heads/main/icons/citra.png"
         },
         {
           "id": "azahar",
