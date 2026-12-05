@@ -133,7 +133,7 @@
         {
           "id": "ppsspp",
           "name": "PPSSPP",
-          "package": "org.ppsspp.ppsspp",
+          "package": "org.ppsspp.ppssppgold",
           "description": "PSP",
           "source": {
             "type": "url",
