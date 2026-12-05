@@ -136,9 +136,8 @@
           "package": "org.ppsspp.ppsspp",
           "description": "PSP",
           "source": {
-            "type": "manual",
-            "note": "Descarga la versión de Android en la web oficial",
-            "link": "https://www.ppsspp.org/download/"
+            "type": "url",
+            "url": "https://www.dropbox.com/scl/fi/x4sptc9jlkex5yp5qsy8v/PPSSPP-Gold_v1.20.4.apk?rlkey=m1g50wddj7bdmj438yl2vsszz&st=z8snnq86&dl=1"
           },
           "icon": "https://raw.githubusercontent.com/n3z7/RG556/refs/heads/main/icons/ppsspp.png"
         },
